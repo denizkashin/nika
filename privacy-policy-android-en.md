@@ -1,6 +1,6 @@
 # NIKA Privacy Policy (Android)
 
-**Last updated: October 26, 2026**
+**Last updated: December 18, 2026**
 
 This Privacy Policy explains what information the NIKA Android app ("NIKA", "the app") and its backend service collect, how it is used, where it is stored, who it is shared with, and the choices you have. NIKA is a personal AI assistant. Some features run entirely on your phone, and others send data to our servers and to the AI providers named below. This policy describes both.
 
@@ -20,8 +20,8 @@ The Android app currently has a Russian-language interface. Where this policy na
 
 ## 2. Summary
 
-- **Your data is used only for the app to work.** We use your data only to make the app work correctly and provide the features you use. We do not use it for commercial or any other purposes: we do not sell it, rent it, use it for advertising or marketing, or share it for anyone else's purposes.
-- **No tracking and no ads.** NIKA does not track you across other companies' apps or websites. It contains no advertising, does not use the Android advertising ID, and contains no third-party analytics or crash-reporting SDKs.
+- **Your data is used only for the app to work.** We use your data only to make the app work correctly and provide the features you use. We do not use it for commercial or any other purposes: we do not sell it, rent it, use it for advertising or marketing, or share it for anyone else's purposes. The exception is usage statistics and crash reports, which we receive only with your separate consent (see Section 6.4).
+- **No tracking and no ads.** NIKA does not track you across other companies' apps or websites. It contains no advertising and does not use the Android advertising ID. NIKA sends **usage statistics and crash reports** to Yandex's AppMetrica service **only with your consent**. You can withdraw this consent at any time (see Section 6.4).
 - **We do not sell your personal information**, and we do not share it for advertising or marketing.
 - **Some processing happens on your phone.** With an on-device model that you download and choose in the model picker, on-device speech recognition and on-device Whisper, your request stays on your device.
 - **Cloud features send data to our server and to AI providers, and only after you allow it.** When a request is answered in the cloud ("Auto" or a cloud model in the model picker), the content you send goes to our server and to the AI model provider that produces the answer (see Section 6). NIKA asks for your permission ("Cloud AI") before it first sends anything to the cloud, and you can withdraw it at any time.
@@ -32,7 +32,7 @@ The Android app currently has a Russian-language interface. Where this policy na
 
 ## 3. Information we collect
 
-We use your data only to make the app work correctly and provide the features you use. We do not use it for commercial or any other purposes: we do not sell it, rent it, use it for advertising or marketing, or share it for anyone else's purposes.
+We use your data only to make the app work correctly and provide the features you use. We do not use it for commercial or any other purposes: we do not sell it, rent it, use it for advertising or marketing, or share it for anyone else's purposes. The exception is usage statistics and crash reports, which we receive only with your separate consent (see Section 6.4).
 
 The categories below describe what NIKA collects and why. None of this data is used for tracking.
 
@@ -86,12 +86,13 @@ NIKA can put together a shopping cart or an order. **NIKA never enters payment d
 ### 3.7 Device and usage information
 
 - **Technical data sent with requests**: your IP address (visible to any server you connect to) and, with some requests, the app platform ("android"). Scheduled tasks are stored with the time zone used to run them. These data are needed to deliver the service, to run tasks at the right time, and to keep the service secure.
+- **Statistics and crash reports (only with your consent)**: device and installation identifiers, a hashed account identifier, IP address, device and app information, actions in the app without their content, crash reports and the install source. This data is received by the AppMetrica service (Yandex LLC (ООО «ЯНДЕКС»)). See Section 6.4 for details.
 - **Usage counters (quotas)**: how many requests and tokens your account has used, so that usage limits can be applied.
 - **On-device only (never sent)**: the declared date of birth from the age check, your Cloud AI choice, your drafts and the conversations you have with the on-device model are stored only on your phone.
 
 ### 3.8 Information we do not collect
 
-NIKA does not request your precise or approximate **location**. It does not access your **contacts**. It does not use your **camera**. It does not read your **photo or media library**: it gets access only to the files you choose in Android's file picker, and it saves files only where you choose in Android's save dialog. It does not use the advertising ID and contains no third-party advertising, analytics or crash-reporting SDKs.
+NIKA does not request your precise or approximate **location**. It does not access your **contacts**. It does not use your **camera**. It does not read your **photo or media library**: it gets access only to the files you choose in Android's file picker, and it saves files only where you choose in Android's save dialog. It does not use the advertising ID and contains no third-party advertising SDKs. The third-party SDK for statistics and crash reports (AppMetrica) sends data only with your consent. If you have given it, AppMetrica determines your country and city from your IP address, but does not receive the location of your device (Section 6.4).
 
 ---
 
@@ -136,7 +137,7 @@ You can revoke NIKA's access at any time on NIKA's **Health** screen («Откл
 - **On your phone**: when you choose an on-device model in the model picker, NIKA uses an AI model that you downloaded to your device (or imported as a file). Your request and the answer are not sent over the internet. On-device memory, file tools, reading text from PDF files and recognizing text in images (OCR) also work on your phone (see Section 8).
 - **In the cloud**: requests in "Auto" mode and requests to a cloud model chosen in the model picker are sent to our server. Our server uses AI models from third-party providers to produce the answer. Errands, the cloud browser, image generation and media effects, account memory and the news feed also work on our server.
 - **Cloud AI permission**: NIKA asks for your permission before it first sends a message or a file to the cloud. You can withdraw it at any time in **Settings → Data & storage → Cloud AI** («Настройки → Данные и место → Облачный ИИ»). While it is off, NIKA does not send your messages or files to the cloud, does not create errands and does not start live voice conversations.
-- **Temporary chat**: these conversations are marked so that they are not saved to your history and never write to memory.
+- **Temporary chat**: these conversations are marked so that they are not saved to your history and never write to memory. If you have allowed statistics and crash reports, events from a temporary chat (for example, submitting and finishing a task) are sent to AppMetrica in the same way as from a regular chat: without the content of the conversation and without any indication that the chat is temporary (Section 6.4).
 
 ### 6.2 Who receives data
 
@@ -147,6 +148,7 @@ We do not sell personal information. We share it only with the recipients below,
 | **Our backend servers** (operated by us with a hosting provider) | Account data, conversations, attachments, account memory, goals, calendar events you save to the NIKA account calendar, reminders and errands, health summaries you sent to a cloud chat, connected-service sessions | Operating the service |
 | **OpenRouter, Inc.** (AI model router), plus the AI model provider selected for the request (for example OpenAI, Anthropic, Google, Mistral, DeepSeek, Qwen or others, depending on the model chosen) | The content of cloud requests: your message, relevant conversation history, memory, attachments and any health summaries you sent to the chat | Producing the AI answer |
 | **OpenRouter, Inc.**, directly from your device (optional), and the audio model provider it uses (currently OpenAI) | Voice recordings and recent turns of the live conversation, if you turn on live voice with your own OpenRouter key | Live voice conversation |
+| **Yandex LLC (ООО «ЯНДЕКС»)** (AppMetrica service), on our behalf, only if you have allowed «Statistics and crash reports» | The data listed in Section 6.4 | Analyzing how the app is used, finding and fixing errors and crashes, improving the app, assessing install sources |
 | **Telegram** | Your Telegram sign-in confirmation | Sign-in |
 | **Third-party services you connect** (online stores and other services in the **Actions** tab) | Your session for that service, your phone number and one-time code (for phone sign-in), and the actions you ask NIKA to take there | Acting in that service for you |
 | **Speech-recognition and text-to-speech services on your phone** (for example Google), only if you use them | Audio for Android voice input; text of replies to be spoken | Speech recognition and spoken replies, under the provider's own privacy policy |
@@ -161,11 +163,37 @@ We may also disclose information when the law requires it, to protect the rights
 
 We do not sell your conversations and do not use them for advertising. We have no control over the data practices of third-party AI providers beyond our agreements with them and their published API terms.
 
+### 6.4 Statistics and crash reports (AppMetrica)
+
+By default, statistics and crash reports are not sent. After the age check, NIKA asks whether you allow them to be sent ("Help improve NIKA?" («Помочь улучшить NIKA?»)). Until you tap **Allow** («Разрешить») in that dialog or turn on **Settings → Data & storage → Statistics and crash reports** («Настройки → Данные и место → Статистика и отчёты о сбоях»), NIKA sends nothing to AppMetrica.
+
+If you allow it, NIKA sends the following data to the AppMetrica service (Yandex LLC (ООО «ЯНДЕКС»)):
+
+- device and app installation identifiers assigned by AppMetrica;
+- a profile identifier: the result of hashing (SHA-256) the internal identifier of your NIKA account. It does not contain your name, login, email address or other contact details, and it is sent only while you are signed in to an account in the app;
+- your IP address, and the country and city determined from the IP address;
+- device and app information: device model and manufacturer, Android version, language, screen parameters, network type and mobile carrier, app version;
+- information about how the app is used: installation and update, launches, sessions and their duration, screens opened;
+- in-app events with technical parameters: consent to statistics, sign-in (the sign-in method), submitting a task (task type, whether there are attachments, the "Think longer" («Думать дольше») mode, and for errands, how it was created and how often it repeats), finishing a task (task type and result: success, empty answer, error, cancelled) and viewing the result;
+- crash and error reports, including crashes in native (machine) code of the on-device model, speech recognition and text recognition: the place of the crash in the program code and technical information about the state of the app and the device at the moment of the crash. A native-code crash report may contain a fragment of the app's memory at the moment of the crash; such fragments are used only to find the cause of the crash;
+- the install source of the app (for example, the app store or the link through which the app was installed).
+
+The app sends all of this data. Our server does not send data to AppMetrica.
+
+**Not sent:** the content of your messages and AI replies, chat titles, files and their names, memory, voice recordings, health data, your name, login, email address, phone number, Telegram data, date of birth, advertising identifiers and precise location. Events from temporary chats are sent in the same way as from regular chats: without content and without any indication that the chat is temporary.
+
+- **Purposes:** analyzing how the app is used, finding and fixing errors and crashes, improving the app and assessing the install sources of the app.
+- **Legal basis:** your consent (clause 1, part 1, Article 6 of Federal Law No. 152-FZ "On Personal Data"), given in a separate document: [Consent to the processing of personal data for statistics and crash reports (NIKA for Android)](https://github.com/denizkashin/nika/blob/master/analytics-consent-android-en.md).
+- **Who processes it:** we remain the operator. Yandex LLC (ООО «ЯНДЕКС»), 16 Lva Tolstogo St., Moscow, 119021, Russia, processes the data on our behalf under the terms of use of the Yandex Metrica and AppMetrica services (https://yandex.ru/legal/metrica_termsofuse/). Under those terms, Yandex LLC may involve companies of its group in the processing, analyze the data, including by combining it with its own data, and use aggregated (generalized) data that does not allow you to be identified for its own purposes.
+- **Where it is stored:** on the servers of Yandex LLC in the territory of the Russian Federation.
+- **Retention:** the consent remains in effect until you withdraw it. The data is kept no longer than is needed for the stated purposes. After we receive your withdrawal of consent, the data is destroyed or anonymized within 30 days, unless the law provides otherwise.
+- **How to opt out:** turn off **Settings → Data & storage → Statistics and crash reports** («Настройки → Данные и место → Статистика и отчёты о сбоях»): sending stops immediately. Turning the switch off does not by itself notify us of the withdrawal, so to have previously sent data deleted, write to **support@lumorai.online**. Declining or withdrawing consent does not limit how the app works.
+
 ---
 
 ## 7. No tracking, no advertising
 
-NIKA does not track you. We do not link data collected in NIKA with data from other companies' apps, websites or offline properties for advertising or advertising measurement, and we do not share your data with data brokers. NIKA does not use the Android advertising ID, shows no ads and contains no third-party analytics or advertising SDKs.
+NIKA does not track you. We do not link data collected in NIKA with data from other companies' apps, websites or offline properties for advertising or advertising measurement, and we do not share your data with data brokers. NIKA does not use the Android advertising ID, shows no ads and contains no third-party advertising SDKs. Statistics and crash reports are sent to AppMetrica only with your consent (Section 6.4) and are not used by us to show ads.
 
 ---
 
@@ -188,6 +216,7 @@ Server data is kept while your account exists, unless you delete it sooner:
 
 - **Delete a conversation**: delete it from your chat history. To avoid saving a conversation at all, use **Temporary chat** («Временный чат»).
 - **Delete memory**: **Settings → Data & storage → Memory** («Настройки → Данные и место → Память»). Delete individual items there. You can also turn off **Remember from conversations** («Запоминать из разговоров») so that the on-device model stops learning memory from your conversations.
+- **Statistics and crash reports**: turn off **Settings → Data & storage → Statistics and crash reports** («Настройки → Данные и место → Статистика и отчёты о сбоях») to stop sending. This data is stored by Yandex LLC (ООО «ЯНДЕКС»), not on our servers, so deleting your account does not delete it. To have previously sent data deleted, write to **support@lumorai.online** (Section 6.4).
 - **Disconnect a service**: **Actions** tab → choose the service → disconnect.
 - **Delete your account**: in the app, go to **Settings → Account → Delete account** («Настройки → Аккаунт → Удалить аккаунт») and confirm. This permanently deletes your account and its conversations, files, images, goals, memory and settings from our servers, and deletes this account's local automations and on-device memory from your phone. After that, you can no longer sign in to it with your login or Telegram. Deletion cannot be undone. Other data stored on the phone, such as personal tasks and downloaded models, is removed when you clear the app's data or uninstall the app.
 - You can also ask us to delete your data by writing to **support@lumorai.online**.
@@ -214,12 +243,12 @@ Depending on where you live, you may have the right to:
 - **delete** your information (most of it you can delete directly in the app, see Section 8.3);
 - **restrict or object to** certain processing;
 - **data portability**;
-- **withdraw consent** at any time, for example by revoking an Android permission or Health Connect access, turning off Cloud AI, turning off memory, disconnecting a service or deleting your account. Withdrawing consent does not affect processing that took place before;
+- **withdraw consent** at any time, for example by revoking an Android permission or Health Connect access, turning off Cloud AI, turning off «Statistics and crash reports», turning off memory, disconnecting a service or deleting your account. Withdrawing consent does not affect processing that took place before;
 - **complain** to your local data-protection authority.
 
 **Users in Russia.** You have the rights provided by Federal Law No. 152-FZ "On Personal Data", including the right to receive information about the processing of your personal data, to demand that it be clarified, blocked or destroyed, to withdraw your consent, and to appeal to Roskomnadzor (the authority for the protection of the rights of personal data subjects) or to a court.
 
-**EEA/UK users (GDPR).** We process your data to perform our contract with you (providing NIKA); on your consent (health data, Android permissions, Cloud AI, optional features and connected services); for our legitimate interests in keeping the service secure and working correctly (security, preventing abuse, reliability); and to comply with legal obligations. Health data is special-category data, which we process only with your explicit consent, given when you grant Health Connect access and ask NIKA about your activity or send a health summary to a chat.
+**EEA/UK users (GDPR).** We process your data to perform our contract with you (providing NIKA); on your consent (health data, Android permissions, Cloud AI, statistics and crash reports, optional features and connected services); for our legitimate interests in keeping the service secure and working correctly (security, preventing abuse, reliability); and to comply with legal obligations. Health data is special-category data, which we process only with your explicit consent, given when you grant Health Connect access and ask NIKA about your activity or send a health summary to a chat.
 
 **California users (CCPA/CPRA).** We do not sell or "share" personal information for cross-context behavioral advertising. We use sensitive personal information (health data, account credentials) only to provide the service you request. You have the right to know, delete and correct your information, and we will not discriminate against you for using these rights.
 
